@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets: never commit these (public repo)
+.env
+*.key
+*.pem
+secrets.*
+
+# Data: only small samples go in git; full datasets stay local
+data/raw/
+data/*.hdf5
+data/*.h5
+data/*.mat
+data/*.zip
+
+# Web viewer (later)
+node_modules/
+
+# Firmware build output (later)
+firmware/**/.pio/
+firmware/**/build/
