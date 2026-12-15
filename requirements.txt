@@ -1,0 +1,15 @@
+# Core maths and data
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+h5py>=3.10        # reads .hdf5 dataset files
+
+# Plots and notebooks
+matplotlib>=3.8
+jupyterlab>=4.0
+
+# Testing
+pytest>=8.0
+
+# Install this project itself in editable mode (src/ layout)
+-e .
