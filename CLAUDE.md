@@ -48,7 +48,7 @@ jupyter lab                      # open notebooks
 - When I say **"let me try"**, give a hint or a skeleton, not the full code.
 - Build **step by step**. Never write the whole project in one go.
 - This repo is **PUBLIC**: never commit personal info, keys or tokens.
-- Commits: author is me (TQS_KHALOOD, GitHub no-reply email). **No** Claude co-author or session lines in commit messages or PRs.
+- Commits: author is me (TQS-KHALOOD, GitHub no-reply email: `359655024+TQS-KHALOOD@users.noreply.github.com`). **No** Claude co-author or session lines in commit messages or PRs.
 - At the end of each session: update the status below, add a few lines to `docs/learning-log.md`, commit with a clear message, and push.
 
 ## Status
