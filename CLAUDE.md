@@ -34,8 +34,10 @@ web/                  three.js 3D viewer (planned)
 ```
 
 ## How to run
+Use **Python 3.12** on both machines (newer versions like 3.15 lack prebuilt h5py wheels → install fails).
 ```bash
 # Ubuntu/WSL only, once: sudo apt install python3-venv
+# Mac, once: brew install python@3.12, then use python3.12 below
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt  # also installs this package in editable mode

@@ -29,6 +29,7 @@ web/                 three.js 3D viewer (planned)
 ```
 
 ## Getting started
+Requires **Python 3.12** (newest versions may lack prebuilt packages for h5py).
 ```bash
 python -m venv .venv
 source .venv/bin/activate
