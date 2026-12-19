@@ -38,6 +38,8 @@ pytest
 ```
 
 ## Roadmap
+Detailed progress and timeline: [docs/roadmap.md](docs/roadmap.md)
+
 1. Load a public IMU dataset with ground-truth orientation
 2. Calibration and baseline estimates
 3. Complementary, Madgwick/Mahony and Kalman filters

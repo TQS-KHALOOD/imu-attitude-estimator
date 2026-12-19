@@ -51,9 +51,10 @@ jupyter lab                      # open notebooks
 - Build **step by step**. Never write the whole project in one go.
 - This repo is **PUBLIC**: never commit personal info, keys or tokens.
 - Commits: author is me (TQS-KHALOOD, GitHub no-reply email: `359655024+TQS-KHALOOD@users.noreply.github.com`). **No** Claude co-author or session lines in commit messages or PRs.
-- At the end of each session: update the status below, add a few lines to `docs/learning-log.md`, commit with a clear message, and push.
+- At the end of each session: update the status below and `docs/roadmap.md` (checklist + Gantt chart), add a few lines to `docs/learning-log.md`, commit with a clear message, and push.
 
 ## Status
+High-level only; the detailed checklist and timeline are in `docs/roadmap.md`.
 - [x] Project setup: structure, requirements, README, CLAUDE.md
 - [x] Choose a dataset and record it in `data/README.md` (BROAD)
 - [ ] Read raw sensor data (or load a dataset) and plot it
