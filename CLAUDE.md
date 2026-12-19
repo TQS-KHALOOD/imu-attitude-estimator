@@ -34,8 +34,10 @@ web/                  three.js 3D viewer (planned)
 ```
 
 ## How to run
+Use **Python 3.12** on both machines (newer versions like 3.15 lack prebuilt h5py wheels → install fails).
 ```bash
 # Ubuntu/WSL only, once: sudo apt install python3-venv
+# Mac, once: brew install python@3.12, then use python3.12 below
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt  # also installs this package in editable mode
@@ -48,10 +50,11 @@ jupyter lab                      # open notebooks
 - When I say **"let me try"**, give a hint or a skeleton, not the full code.
 - Build **step by step**. Never write the whole project in one go.
 - This repo is **PUBLIC**: never commit personal info, keys or tokens.
-- Commits: author is me (TQS_KHALOOD, GitHub no-reply email). **No** Claude co-author or session lines in commit messages or PRs.
-- At the end of each session: update the status below, add a few lines to `docs/learning-log.md`, commit with a clear message, and push.
+- Commits: author is me (TQS-KHALOOD, GitHub no-reply email: `359655024+TQS-KHALOOD@users.noreply.github.com`). **No** Claude co-author or session lines in commit messages or PRs.
+- At the end of each session: update the status below and `docs/roadmap.md` (checklist + Gantt chart), add a few lines to `docs/learning-log.md`, commit with a clear message, and push.
 
 ## Status
+High-level only; the detailed checklist and timeline are in `docs/roadmap.md`.
 - [x] Project setup: structure, requirements, README, CLAUDE.md
 - [x] Choose a dataset and record it in `data/README.md` (BROAD)
 - [ ] Read raw sensor data (or load a dataset) and plot it
