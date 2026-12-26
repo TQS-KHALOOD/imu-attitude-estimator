@@ -68,7 +68,8 @@ High-level only; the detailed checklist and timeline are in `docs/roadmap.md`.
 - [ ] Write-up in README for my CV/portfolio
 
 ## Next step
-Done so far: environment works on the PC (`pytest` passes), and BROAD trial 01 is downloaded to `data/raw/broad/`.
-1. Merge PR #2 (dataset docs), then `git switch main && git pull && git switch -c feature/data-loader`.
-2. Explore trial 01 in `notebooks/01_explore_data.ipynb`: list the fields, read `f.attrs["info"]`, plot gyro and accel against time, and check that |acc| ≈ 9.81 at rest.
-3. Then turn it into `load_broad(path)` in `io.py` + `scripts/plot_raw.py`.
+Done so far: both machines set up (Python 3.12, tests pass). In `notebooks/01_explore_data.ipynb` (branch `feature/data-loader`, Mac): opened BROAD trial 01, read units, built `t`, plotted gyro, accel and |acc|.
+1. Tidy the notebook: create `t` once in the loading cell, fix the |acc| plot (no legend, clearer title), then Kernel → Restart and Run All.
+2. Measure mean |acc| for t < 30 s (boolean mask) and compare with 9.81.
+3. Plot the magnetometer.
+4. Then turn it into `load_broad(path)` in `io.py` + a test + `scripts/plot_raw.py`.

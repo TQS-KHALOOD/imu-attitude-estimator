@@ -44,10 +44,12 @@ gantt
 
 ### Phase 1: Understand the data
 - [x] Open the BROAD file in a notebook and list its contents
-- [ ] Read the file's description (`attrs["info"]`): units, sampling rate
-- [ ] Load gyro/accel arrays, build a time axis
-- [ ] Plot raw gyro, accel and magnetometer over time
-- [ ] Sanity check: \|acc\| ≈ 9.81 m/s² at rest
+- [x] Read the file's description (`attrs["info"]`): units, sampling rate
+- [x] Load gyro/accel arrays, build a time axis
+- [x] Plot raw gyro and accel over time
+- [ ] Plot the magnetometer over time
+- [x] Plot \|acc\| over time: ≈ 10 when still, 4.5–16 during motion
+- [ ] Measure mean \|acc\| in the still period (t < 30 s) and compare with 9.81
 - [ ] Write `load_broad(path)` in `src/imu_estimator/io.py` + a test
 - [ ] `scripts/plot_raw.py` saves `results/raw_trial01.png`
 
